@@ -1,3 +1,5 @@
+## [1.1.39](https://github.com/FRSOURCE/babylon-box3d/compare/v1.1.38...v1.1.39) (2026-11-30)
+
 ## [1.1.38](https://github.com/FRSOURCE/babylon-box3d/compare/v1.1.37...v1.1.38) (2026-11-23)
 
 ## [1.1.37](https://github.com/FRSOURCE/babylon-box3d/compare/v1.1.36...v1.1.37) (2026-11-23)
